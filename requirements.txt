@@ -1,0 +1,6 @@
+streamlit
+gensim
+spacy
+nltk
+pypdf
+numpy
